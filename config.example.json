@@ -1,0 +1,69 @@
+{
+  "extractor": {
+    "base-directory": "active",
+    "directory": ["{stem}"],
+    "filename": "{filename}-frame-{index:04d}.{extension}",
+    "extension": "jpg",
+    "fps": 5,
+    "frame-interval": null,
+    "jpeg-quality": 90,
+    "chroma": 2,
+    "chroma-subsampling": "4:4:4",
+    "cpu": 0,
+    "scale": null,
+    "start-time": null,
+    "end-time": null,
+    "backend": "auto",
+    "skip-existing": false,
+    "overwrite": true,
+    "recursive": true,
+    "get-metadata": false,
+    "exif": null,
+    "enhance": [],
+    "models-directory": "models",
+    "enhance-tile-size": 512,
+    "enhance-tile-pad": 16,
+    "extensions": [
+      "mp4",
+      "mkv",
+      "mov",
+      "avi",
+      "webm",
+      "m4v",
+      "wmv",
+      "flv",
+      "ts"
+    ],
+    "progress": {
+      "mode": "batch",
+      "batch-single-bar": true,
+      "bar-width": 32,
+      "ascii": false
+    }
+  },
+  "output": {
+    "mode": "auto",
+    "progress": true,
+    "color": true,
+    "log": {
+      "level": "info",
+      "format": "[{asctime}] [{levelname}] {message}",
+      "file": null,
+      "warnings-as-flags": true
+    }
+  },
+  "batch": {
+    "continue-on-error": true,
+    "#max-workers": "{MAX_THREADS} max CPU threads available for your PC (Your CPU's total threads - 4) [4 minimum]",
+    "#max-workers": "DO NOT GO ABOVE THIS UNLESS YOU KNOW WHAT YOU'RE DOING",
+    "workers": 4,
+    "sort": "name",
+    "summary": true
+  },
+  "windows": {
+    "context-menu-label": "Process with Frame by Frame",
+    "shell": "wt",
+    "keep-open": true,
+    "debounce-ms": 350
+  }
+}

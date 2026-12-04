@@ -1,0 +1,191 @@
+{
+  "source": "https://openmodeldb.info/",
+  "models": {
+    "denoise": {
+      "key": "denoise",
+      "aliases": [
+        "dn"
+      ],
+      "label": "Denoise",
+      "openmodeldb_id": "1x-DeNoise-realplksr-otf",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-DeNoise-realplksr-otf",
+      "name": "1xDeNoise_realplksr_otf ",
+      "author": "helaman",
+      "architecture": "realplksr",
+      "scale": 1,
+      "license": "CC-BY-4.0",
+      "filename": "1xDeNoise_realplksr_otf.safetensors",
+      "format": "safetensors",
+      "size_bytes": 29486580,
+      "sha256": "0a3e22bdcb70dd790fce66f45df8d07e774e269b17c92a2835162b150d4a365c",
+      "download_url": "https://github.com/Phhofm/models/releases/download/1xDeNoise_realplksr_otf/1xDeNoise_realplksr_otf.safetensors"
+    },
+    "deblur": {
+      "key": "deblur",
+      "aliases": [
+        "deblue",
+        "db",
+        "sharpen"
+      ],
+      "label": "DeBlur",
+      "openmodeldb_id": "1x-HurrDeblur-SuperUltraCompact",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-HurrDeblur-SuperUltraCompact",
+      "name": "HurrDeblur SuperUltraCompact",
+      "author": "zarxrax",
+      "architecture": "compact",
+      "scale": 1,
+      "license": "WTFPL",
+      "filename": "1x-HurrDeblur-SuperUltraCompact.pth",
+      "format": "pth",
+      "size_bytes": 362039,
+      "sha256": "d91fa17c4392918af37e3b9b3a4ebbf2affe591f39046a34f0c67543a35f401e",
+      "download_url": "https://objectstorage.us-phoenix-1.oraclecloud.com/n/ax6ygfvpvzka/b/open-modeldb-files/o/1x-HurrDeblur-SuperUltraCompact.pth"
+    },
+    "decompression": {
+      "key": "decompression",
+      "aliases": [
+        "remove-compression",
+        "compression",
+        "dejpeg",
+        "deh264",
+        "dc"
+      ],
+      "label": "Remove Compression",
+      "openmodeldb_id": "1x-DeH264-realplksr",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-DeH264-realplksr",
+      "name": "1xDeH264_realplksr",
+      "author": "helaman",
+      "architecture": "realplksr",
+      "scale": 1,
+      "license": "CC-BY-4.0",
+      "filename": "1xDeH264_realplksr.safetensors",
+      "format": "safetensors",
+      "size_bytes": 29486580,
+      "sha256": "91f054af6308e37b81c261ecf775a58be5fa1d37a816709db5d0fea6fceb24b8",
+      "download_url": "https://github.com/Phhofm/models/releases/download/1xDeH264_realplksr/1xDeH264_realplksr.safetensors"
+    },
+    "upscale": {
+      "key": "upscale",
+      "aliases": [
+        "x2",
+        "2x",
+        "x2-upscale",
+        "upscale-2x",
+        "upscale2x"
+      ],
+      "label": "x2 Upscale",
+      "openmodeldb_id": "2x-LiveActionV1-SPAN",
+      "openmodeldb_url": "https://openmodeldb.info/models/2x-LiveActionV1-SPAN",
+      "name": "2xLiveActionV1_SPAN",
+      "author": "jcj83429",
+      "architecture": "span",
+      "scale": 2,
+      "license": "CC-BY-NC-SA-4.0",
+      "filename": "2xLiveActionV1_SPAN_490000.pth",
+      "format": "pth",
+      "size_bytes": 8947821,
+      "sha256": "8b166c75831ea7f694d9058ee9c8df8148af8cc1d2b57e69e6581b15cab572f7",
+      "download_url": "https://raw.githubusercontent.com/jcj83429/upscaling/f73a3a02874360ec6ced18f8bdd8e43b5d7bba57/2xLiveActionV1_SPAN/2xLiveActionV1_SPAN_490000.pth"
+    },
+    "dehalo": {
+      "key": "dehalo",
+      "aliases": [
+        "dh"
+      ],
+      "label": "DeHalo",
+      "openmodeldb_id": "1x-Epsilon-one-compact",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-Epsilon-one-compact",
+      "name": "Epsilon-one compact",
+      "author": "eva-01",
+      "architecture": "compact",
+      "scale": 1,
+      "license": "CC-BY-NC-SA-4.0",
+      "filename": "1x-Epsilon-one-compact.pth",
+      "format": "pth",
+      "size_bytes": 4795821,
+      "sha256": "1326bd9e45a198be6ca84919ade3fec458a07d078894a644711ed72cef66d096",
+      "download_url": "https://objectstorage.us-phoenix-1.oraclecloud.com/n/ax6ygfvpvzka/b/open-modeldb-files/o/1x-Epsilon-one-compact.pth"
+    },
+    "dedither": {
+      "key": "dedither",
+      "aliases": [
+        "dd"
+      ],
+      "label": "DeDither",
+      "openmodeldb_id": "1x-DitherDeleterV3-Smooth",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-DitherDeleterV3-Smooth",
+      "name": "DitherDeleterV3 Smooth",
+      "author": "mutin-choler",
+      "architecture": "esrgan",
+      "scale": 1,
+      "license": "WTFPL",
+      "filename": "1x-DitherDeleterV3-Smooth.pth",
+      "format": "pth",
+      "size_bytes": 66665765,
+      "sha256": "1e98cb5427d16baeb83033c574d1ca4d8dadf05dd043b32c3ba98f75e30f6205",
+      "download_url": "https://drive.usercontent.google.com/download?id=1C6RTSFkBnidfBxBI6HjasgUEIgAzG3l3&export=download&confirm=t"
+    },
+    "dehalftone": {
+      "key": "dehalftone",
+      "aliases": [
+        "descreen",
+        "descreentone",
+        "dht"
+      ],
+      "label": "DeHalftone",
+      "openmodeldb_id": "1x-wtp-descreentone-compact",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-wtp-descreentone-compact",
+      "name": "wtp_descreentone_compact",
+      "author": "umzi-x-dead",
+      "architecture": "compact",
+      "scale": 1,
+      "license": null,
+      "filename": "1x-wtp-descreentone-compact.pth",
+      "format": "pth",
+      "size_bytes": 4796937,
+      "sha256": "7d71a687f80c665559c1eeb0b3743c2a58579aa51203378cc4ccbe6c904ef20a",
+      "download_url": "https://drive.usercontent.google.com/download?id=1UNit4mE0DLQjq2niHp_U-gTnv8k5twAd&export=download&confirm=t"
+    },
+    "colorize": {
+      "key": "colorize",
+      "aliases": [
+        "color",
+        "col"
+      ],
+      "label": "Colorize",
+      "openmodeldb_id": "1x-SpongeColor-Lite",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-SpongeColor-Lite",
+      "name": "SpongeColor Lite",
+      "author": "joey",
+      "architecture": "esrgan",
+      "scale": 1,
+      "license": "CC-BY-NC-SA-4.0",
+      "filename": "1x-SpongeColor-Lite.pth",
+      "format": "pth",
+      "size_bytes": 20096297,
+      "sha256": "60bb61bffe5b2260670f7530173770f35a856a6919eec5962985ac97150bdeec",
+      "download_url": "https://objectstorage.us-phoenix-1.oraclecloud.com/n/ax6ygfvpvzka/b/open-modeldb-files/o/1x-SpongeColor-Lite.pth"
+    },
+    "antialias": {
+      "key": "antialias",
+      "aliases": [
+        "anti-aliasing",
+        "aa",
+        "dealias"
+      ],
+      "label": "Anti-Aliasing",
+      "openmodeldb_id": "1x-SuperScale",
+      "openmodeldb_url": "https://openmodeldb.info/models/1x-SuperScale",
+      "name": "SuperScale",
+      "author": "kim2091",
+      "architecture": "span",
+      "scale": 1,
+      "license": "CC-BY-NC-SA-4.0",
+      "filename": "1x-SuperScale_SPAN.safetensors",
+      "format": "safetensors",
+      "size_bytes": 8888072,
+      "sha256": "703e497308ec1ba0efdb720a04d055f4c91422bbd406a91553f77de8f16df489",
+      "download_url": "https://github.com/Kim2091/Kim2091-Models/releases/download/1x-SuperScale/1x-SuperScale_SPAN.safetensors"
+    }
+  }
+}

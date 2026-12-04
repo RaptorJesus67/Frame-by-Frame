@@ -1,0 +1,8 @@
+{
+  "name": "FrameSieve",
+  "description": "High-resolution video frame extractor CLI and workbench with gallery-dl style config.json, in-place batch progress bars, verbose logging, pip packaging, and Windows Explorer multi-file context menu integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

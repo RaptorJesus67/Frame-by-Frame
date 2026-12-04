@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frame-by-frame"
+version = "1.0.2"
+description = "Frame by Frame (fbf): High-resolution video frame extractor CLI with gallery-dl style config.json, in-place batch progress bars, default editor config opening (-C/--config), and Windows Explorer multi-file context menu support."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Frame by Frame Contributors" }
+]
+keywords = ["video", "frame-extractor", "jpeg", "ffmpeg", "cli", "batch", "windows-explorer", "fbf"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video :: Conversion",
+]
+dependencies = [
+    "Pillow>=10.0.0",
+    "opencv-python>=4.8.0",
+    "colorama>=0.4.6",
+    "yt-dlp>=2024.8.0",
+]
+
+[project.optional-dependencies]
+enhance = [
+    "torch>=2.1.0",
+    "spandrel>=0.4.0",
+    "spandrel-extra-arches>=0.2.0",
+    "safetensors>=0.4.0",
+    "numpy>=1.24.0",
+]
+dev = [
+    "build>=1.0.0",
+    "twine>=5.0.0",
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+fbf = "framesieve.cli:main"
+framebyframe = "framesieve.cli:main"
+frame-by-frame = "framesieve.cli:main"
+frame-bf = "framesieve.cli:main"
+fbf-context = "framesieve.win_context:context_entry_main"
+
+[project.urls]
+Documentation = "https://github.com/frame-by-frame/fbf#readme"
+Repository = "https://github.com/frame-by-frame/fbf"
+
+[tool.setuptools.packages.find]
+include = ["fbf*", "framesieve*"]

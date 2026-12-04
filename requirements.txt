@@ -1,0 +1,14 @@
+# FrameSieve Runtime Dependencies
+# Install with: pip install -r requirements.txt
+
+# High-resolution JPEG encoding & EXIF/subsampling control (fallback & post-processing)
+Pillow>=10.0.0
+
+# Video decoding fallback when FFmpeg binary is unavailable on PATH
+opencv-python>=4.8.0
+
+# Cross-platform ANSI terminal escape sequences for Windows cmd.exe / PowerShell
+colorama>=0.4.6
+
+# YouTube video downloader for direct URL & short-link inputs
+yt-dlp>=2024.8.0

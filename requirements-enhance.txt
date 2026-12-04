@@ -1,0 +1,9 @@
+# Optional AI frame enhancement extras for Frame by Frame (fbf)
+# Installs the tools required to run OpenModelDB models (Compact, SPAN, RealPLKSR, ESRGAN, SwinIR, etc.)
+# Install via: pip install -r requirements-enhance.txt
+# Or via extras: pip install -e ".[enhance]"
+torch>=2.1.0
+spandrel>=0.4.0
+spandrel-extra-arches>=0.2.0
+safetensors>=0.4.0
+numpy>=1.24.0

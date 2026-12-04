@@ -1,0 +1,10 @@
+{
+  "ImageDescription": "Frame {index:04d} extracted from {filename} ({width}x{height}, {codec}) at {timestamp}s",
+  "Software": "Frame by Frame (fbf) v1.0.2",
+  "Make": "{codec}",
+  "Model": "{chroma}",
+  "DateTime": "{creation_time}",
+  "Artist": "{tag.artist}",
+  "Copyright": "{tag.copyright}",
+  "DocumentName": "{filename}-frame-{index:04d}.{extension}"
+}
